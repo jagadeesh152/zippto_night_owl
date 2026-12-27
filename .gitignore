@@ -1,0 +1,6 @@
+orders_clean.csv
+.ipynb_checkpoints/
+.env
+.env.*
+__pycache__/
+*.pyc
